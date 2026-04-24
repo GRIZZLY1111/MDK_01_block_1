@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\SolihovMD_01_07.csproj|c:\\users\\st310-08\\desktop\\solihovmd_01_07\\solihov\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\SolihovMD_01_07.csproj|solutionrelative:solihov\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A42675-AD1B-49F1-8280-D63E18A16254}|ProectTests\\ProectTests.csproj|c:\\users\\st310-08\\desktop\\solihovmd_01_07\\proecttests\\proecttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A42675-AD1B-49F1-8280-D63E18A16254}|ProectTests\\ProectTests.csproj|solutionrelative:proecttests\\proecttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\Solihov.csproj|c:\\users\\st310-08\\desktop\\solihovmd_01_07\\solihov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\Solihov.csproj|solutionrelative:solihov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\SolihovMD_01_07.csproj|c:\\users\\st310-08\\desktop\\solihovmd_01_07\\solihov\\naslednikcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7046843-4B2E-4D6B-9EAE-69489D63F613}|Solihov\\SolihovMD_01_07.csproj|solutionrelative:solihov\\naslednikcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 251,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\Car.cs",
+              "RelativeDocumentMoniker": "Solihov\\Car.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\Car.cs",
+              "RelativeToolTip": "Solihov\\Car.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAIwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:44:47.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NaslednikCar.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\NaslednikCar.cs",
+              "RelativeDocumentMoniker": "Solihov\\NaslednikCar.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\NaslednikCar.cs",
+              "RelativeToolTip": "Solihov\\NaslednikCar.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:41:27.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\Program.cs",
+              "RelativeDocumentMoniker": "Solihov\\Program.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\Solihov\\Program.cs",
+              "RelativeToolTip": "Solihov\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:36:03.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProectTests.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\ProectTests\\ProectTests.cs",
+              "RelativeDocumentMoniker": "ProectTests\\ProectTests.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\SolihovMD_01_07\\ProectTests\\ProectTests.cs",
+              "RelativeToolTip": "ProectTests\\ProectTests.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwEkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:25:53.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

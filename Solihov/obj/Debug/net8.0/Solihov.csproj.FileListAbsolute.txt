@@ -1,0 +1,14 @@
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\bin\Debug\net8.0\Solihov.exe
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\bin\Debug\net8.0\Solihov.deps.json
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\bin\Debug\net8.0\Solihov.runtimeconfig.json
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\bin\Debug\net8.0\Solihov.dll
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\bin\Debug\net8.0\Solihov.pdb
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.AssemblyInfoInputs.cache
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.AssemblyInfo.cs
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.dll
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\refint\Solihov.dll
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.pdb
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\Solihov.genruntimeconfig.cache
+C:\Users\st310-08\Desktop\SolihovMD_01_07\Solihov\obj\Debug\net8.0\ref\Solihov.dll
